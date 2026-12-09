@@ -6,4 +6,4 @@ Template Repo for the GitHub Actions lecture (Software Engineering)
 | Plateform-Specific|
 |-------------------|
 | ![Windows MSVC](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/0Vitalii0/b882f95e9c35cb1fb16a1ecf712e719c/raw/windows-badge.json&cacheSeconds=60) 
-![Linux GCC](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/0Vitalii0/b882f95e9c35cb1fb16a1ecf712e719c/raw/windows-badge.json&cacheSeconds=60)|
+![Linux GCC](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/0Vitalii0/b882f95e9c35cb1fb16a1ecf712e719c/raw/linux-badge.json&cacheSeconds=60)|
